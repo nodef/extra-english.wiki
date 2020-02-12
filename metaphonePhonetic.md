@@ -1,4 +1,4 @@
-Get [Metaphone] phonetic of english text.
+Gets [Metaphone] phonetic of english text.
 
 ```javascript
 english.metaphonePhonetic(txt);
