@@ -22,4 +22,4 @@ english.nysiisPhonetic('Heitschmidt');
 // 'HATSNAD'
 ```
 
-[Caverphone]: https://en.wikipedia.org/wiki/Caverphone
+[NYSIIS]: https://en.wikipedia.org/wiki/New_York_State_Identification_and_Intelligence_System
